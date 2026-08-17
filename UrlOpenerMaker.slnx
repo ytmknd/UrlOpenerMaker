@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="UrlOpenerMaker/UrlOpenerMaker.csproj" />
+  <Project Path="UrlOpenerMaker.Tests/UrlOpenerMaker.Tests.csproj" />
+</Solution>
